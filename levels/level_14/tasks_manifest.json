@@ -1,0 +1,72 @@
+[
+  {
+    "level": 14,
+    "task_id": "task_01",
+    "title": "Class Team",
+    "description": "Make multiple classes work together.",
+    "relative_path": "levels/level_14/tasks/task_01"
+  },
+  {
+    "level": 14,
+    "task_id": "task_02",
+    "title": "Validation Class",
+    "description": "Validate values inside a class.",
+    "relative_path": "levels/level_14/tasks/task_02"
+  },
+  {
+    "level": 14,
+    "task_id": "task_03",
+    "title": "Composition Demo",
+    "description": "Use one object inside another object.",
+    "relative_path": "levels/level_14/tasks/task_03"
+  },
+  {
+    "level": 14,
+    "task_id": "task_04",
+    "title": "Bug Fix OOP",
+    "description": "Fix bugs inside a class-based program.",
+    "relative_path": "levels/level_14/tasks/task_04"
+  },
+  {
+    "level": 14,
+    "task_id": "task_05",
+    "title": "State Machine",
+    "description": "Model simple state transitions.",
+    "relative_path": "levels/level_14/tasks/task_05"
+  },
+  {
+    "level": 14,
+    "task_id": "task_06",
+    "title": "Organizer App",
+    "description": "Design a small organizer with classes.",
+    "relative_path": "levels/level_14/tasks/task_06"
+  },
+  {
+    "level": 14,
+    "task_id": "task_07",
+    "title": "Cleaner Constructor",
+    "description": "Refactor a constructor for clearer setup.",
+    "relative_path": "levels/level_14/tasks/task_07"
+  },
+  {
+    "level": 14,
+    "task_id": "task_08",
+    "title": "Proc To OOP",
+    "description": "Turn procedural code into OOP design.",
+    "relative_path": "levels/level_14/tasks/task_08"
+  },
+  {
+    "level": 14,
+    "task_id": "task_09",
+    "title": "Aggregator Object",
+    "description": "Collect results through a dedicated object.",
+    "relative_path": "levels/level_14/tasks/task_09"
+  },
+  {
+    "level": 14,
+    "task_id": "task_10",
+    "title": "Service Pattern",
+    "description": "Use a reusable service class for operations.",
+    "relative_path": "levels/level_14/tasks/task_10"
+  }
+]

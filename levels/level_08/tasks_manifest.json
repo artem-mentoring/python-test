@@ -1,0 +1,72 @@
+[
+  {
+    "level": 8,
+    "task_id": "task_01",
+    "title": "Letter Counter",
+    "description": "Count letters with a dictionary.",
+    "relative_path": "levels/level_08/tasks/task_01"
+  },
+  {
+    "level": 8,
+    "task_id": "task_02",
+    "title": "Inventory Tracker",
+    "description": "Track quantities by item name.",
+    "relative_path": "levels/level_08/tasks/task_02"
+  },
+  {
+    "level": 8,
+    "task_id": "task_03",
+    "title": "Word Frequency",
+    "description": "Build a word frequency table.",
+    "relative_path": "levels/level_08/tasks/task_03"
+  },
+  {
+    "level": 8,
+    "task_id": "task_04",
+    "title": "Marks Dictionary",
+    "description": "Store students and marks in a dictionary.",
+    "relative_path": "levels/level_08/tasks/task_04"
+  },
+  {
+    "level": 8,
+    "task_id": "task_05",
+    "title": "Unique Words",
+    "description": "Use a set to collect unique words.",
+    "relative_path": "levels/level_08/tasks/task_05"
+  },
+  {
+    "level": 8,
+    "task_id": "task_06",
+    "title": "Phone Book",
+    "description": "Look up names in a phone book.",
+    "relative_path": "levels/level_08/tasks/task_06"
+  },
+  {
+    "level": 8,
+    "task_id": "task_07",
+    "title": "Vote Counter",
+    "description": "Count votes for simple choices.",
+    "relative_path": "levels/level_08/tasks/task_07"
+  },
+  {
+    "level": 8,
+    "task_id": "task_08",
+    "title": "Character Map",
+    "description": "Count character frequency.",
+    "relative_path": "levels/level_08/tasks/task_08"
+  },
+  {
+    "level": 8,
+    "task_id": "task_09",
+    "title": "Cache Demo",
+    "description": "Store computed values in a cache dictionary.",
+    "relative_path": "levels/level_08/tasks/task_09"
+  },
+  {
+    "level": 8,
+    "task_id": "task_10",
+    "title": "Duplicate Finder",
+    "description": "Use a set to find duplicates.",
+    "relative_path": "levels/level_08/tasks/task_10"
+  }
+]

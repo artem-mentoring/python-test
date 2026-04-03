@@ -1,0 +1,72 @@
+[
+  {
+    "level": 1,
+    "task_id": "task_01",
+    "title": "Greeting Poster",
+    "description": "Print a greeting with the student's name.",
+    "relative_path": "levels/level_01/tasks/task_01"
+  },
+  {
+    "level": 1,
+    "task_id": "task_02",
+    "title": "Name Echo",
+    "description": "Read a name and answer with a friendly sentence.",
+    "relative_path": "levels/level_01/tasks/task_02"
+  },
+  {
+    "level": 1,
+    "task_id": "task_03",
+    "title": "Two Number Sum",
+    "description": "Read two numbers and print their total.",
+    "relative_path": "levels/level_01/tasks/task_03"
+  },
+  {
+    "level": 1,
+    "task_id": "task_04",
+    "title": "Input Converter",
+    "description": "Turn text input into a number before using it.",
+    "relative_path": "levels/level_01/tasks/task_04"
+  },
+  {
+    "level": 1,
+    "task_id": "task_05",
+    "title": "Sentence Builder",
+    "description": "Format a sentence with two variables.",
+    "relative_path": "levels/level_01/tasks/task_05"
+  },
+  {
+    "level": 1,
+    "task_id": "task_06",
+    "title": "Age Message",
+    "description": "Show a message based on an age value.",
+    "relative_path": "levels/level_01/tasks/task_06"
+  },
+  {
+    "level": 1,
+    "task_id": "task_07",
+    "title": "Animal Fan",
+    "description": "Print a favourite animal card.",
+    "relative_path": "levels/level_01/tasks/task_07"
+  },
+  {
+    "level": 1,
+    "task_id": "task_08",
+    "title": "Word Repeater",
+    "description": "Repeat one word several times in a clean layout.",
+    "relative_path": "levels/level_01/tasks/task_08"
+  },
+  {
+    "level": 1,
+    "task_id": "task_09",
+    "title": "Weather Note",
+    "description": "Print a temperature message from input.",
+    "relative_path": "levels/level_01/tasks/task_09"
+  },
+  {
+    "level": 1,
+    "task_id": "task_10",
+    "title": "Math Line",
+    "description": "Display the result of a small arithmetic expression.",
+    "relative_path": "levels/level_01/tasks/task_10"
+  }
+]

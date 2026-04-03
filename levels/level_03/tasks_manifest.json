@@ -1,0 +1,72 @@
+[
+  {
+    "level": 3,
+    "task_id": "task_01",
+    "title": "Grade Classifier",
+    "description": "Turn a numeric score into a grade message.",
+    "relative_path": "levels/level_03/tasks/task_01"
+  },
+  {
+    "level": 3,
+    "task_id": "task_02",
+    "title": "Weather Advice",
+    "description": "Give advice from weather conditions.",
+    "relative_path": "levels/level_03/tasks/task_02"
+  },
+  {
+    "level": 3,
+    "task_id": "task_03",
+    "title": "Ticket Price",
+    "description": "Set ticket price from age bands.",
+    "relative_path": "levels/level_03/tasks/task_03"
+  },
+  {
+    "level": 3,
+    "task_id": "task_04",
+    "title": "Discount Rule",
+    "description": "Choose a shop discount from several conditions.",
+    "relative_path": "levels/level_03/tasks/task_04"
+  },
+  {
+    "level": 3,
+    "task_id": "task_05",
+    "title": "RPS Judge",
+    "description": "Decide who wins in rock-paper-scissors.",
+    "relative_path": "levels/level_03/tasks/task_05"
+  },
+  {
+    "level": 3,
+    "task_id": "task_06",
+    "title": "Menu Choice",
+    "description": "React to several menu options.",
+    "relative_path": "levels/level_03/tasks/task_06"
+  },
+  {
+    "level": 3,
+    "task_id": "task_07",
+    "title": "Weekday Or Weekend",
+    "description": "Classify a day name.",
+    "relative_path": "levels/level_03/tasks/task_07"
+  },
+  {
+    "level": 3,
+    "task_id": "task_08",
+    "title": "Quiz Round",
+    "description": "Check one quiz answer and print feedback.",
+    "relative_path": "levels/level_03/tasks/task_08"
+  },
+  {
+    "level": 3,
+    "task_id": "task_09",
+    "title": "Number Sign",
+    "description": "Tell if a number is negative, zero, or positive.",
+    "relative_path": "levels/level_03/tasks/task_09"
+  },
+  {
+    "level": 3,
+    "task_id": "task_10",
+    "title": "Input Validator",
+    "description": "Accept input only when several conditions pass.",
+    "relative_path": "levels/level_03/tasks/task_10"
+  }
+]

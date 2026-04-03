@@ -1,0 +1,72 @@
+[
+  {
+    "level": 11,
+    "task_id": "task_01",
+    "title": "Recursive Sum",
+    "description": "Use recursion to sum values.",
+    "relative_path": "levels/level_11/tasks/task_01"
+  },
+  {
+    "level": 11,
+    "task_id": "task_02",
+    "title": "Search Path",
+    "description": "Search data with a clear step-by-step algorithm.",
+    "relative_path": "levels/level_11/tasks/task_02"
+  },
+  {
+    "level": 11,
+    "task_id": "task_03",
+    "title": "Pattern Builder",
+    "description": "Construct a structured algorithmic pattern.",
+    "relative_path": "levels/level_11/tasks/task_03"
+  },
+  {
+    "level": 11,
+    "task_id": "task_04",
+    "title": "Puzzle Solver",
+    "description": "Solve a simple puzzle with repeated decisions.",
+    "relative_path": "levels/level_11/tasks/task_04"
+  },
+  {
+    "level": 11,
+    "task_id": "task_05",
+    "title": "Parser Helper",
+    "description": "Build a reusable parser for text commands.",
+    "relative_path": "levels/level_11/tasks/task_05"
+  },
+  {
+    "level": 11,
+    "task_id": "task_06",
+    "title": "Validation Flow",
+    "description": "Handle a harder sequence of validation rules.",
+    "relative_path": "levels/level_11/tasks/task_06"
+  },
+  {
+    "level": 11,
+    "task_id": "task_07",
+    "title": "Ranking Logic",
+    "description": "Sort and rank results with tie handling.",
+    "relative_path": "levels/level_11/tasks/task_07"
+  },
+  {
+    "level": 11,
+    "task_id": "task_08",
+    "title": "Nested Data",
+    "description": "Work with nested lists or dictionaries.",
+    "relative_path": "levels/level_11/tasks/task_08"
+  },
+  {
+    "level": 11,
+    "task_id": "task_09",
+    "title": "Path Runner",
+    "description": "Choose a path through linked steps.",
+    "relative_path": "levels/level_11/tasks/task_09"
+  },
+  {
+    "level": 11,
+    "task_id": "task_10",
+    "title": "Decompose Problem",
+    "description": "Break a larger task into smaller algorithmic parts.",
+    "relative_path": "levels/level_11/tasks/task_10"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "level": 7,
+    "task_id": "task_01",
+    "title": "Greeting Function",
+    "description": "Write a function that returns a greeting.",
+    "relative_path": "levels/level_07/tasks/task_01"
+  },
+  {
+    "level": 7,
+    "task_id": "task_02",
+    "title": "Function Calculator",
+    "description": "Split calculator operations into functions.",
+    "relative_path": "levels/level_07/tasks/task_02"
+  },
+  {
+    "level": 7,
+    "task_id": "task_03",
+    "title": "Value Validator",
+    "description": "Create a reusable validation function.",
+    "relative_path": "levels/level_07/tasks/task_03"
+  },
+  {
+    "level": 7,
+    "task_id": "task_04",
+    "title": "Score Summary",
+    "description": "Use functions to summarize scores.",
+    "relative_path": "levels/level_07/tasks/task_04"
+  },
+  {
+    "level": 7,
+    "task_id": "task_05",
+    "title": "Text Cleanup",
+    "description": "Move cleanup logic into helper functions.",
+    "relative_path": "levels/level_07/tasks/task_05"
+  },
+  {
+    "level": 7,
+    "task_id": "task_06",
+    "title": "Number Classifier",
+    "description": "Return labels from a classifier function.",
+    "relative_path": "levels/level_07/tasks/task_06"
+  },
+  {
+    "level": 7,
+    "task_id": "task_07",
+    "title": "Dice Wrapper",
+    "description": "Wrap random dice logic in a function.",
+    "relative_path": "levels/level_07/tasks/task_07"
+  },
+  {
+    "level": 7,
+    "task_id": "task_08",
+    "title": "Menu App",
+    "description": "Use functions for each menu action.",
+    "relative_path": "levels/level_07/tasks/task_08"
+  },
+  {
+    "level": 7,
+    "task_id": "task_09",
+    "title": "Helper Refactor",
+    "description": "Break one long script into helper functions.",
+    "relative_path": "levels/level_07/tasks/task_09"
+  },
+  {
+    "level": 7,
+    "task_id": "task_10",
+    "title": "Logic Split",
+    "description": "Separate input, processing, and output functions.",
+    "relative_path": "levels/level_07/tasks/task_10"
+  }
+]

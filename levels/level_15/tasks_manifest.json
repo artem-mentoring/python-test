@@ -1,0 +1,72 @@
+[
+  {
+    "level": 15,
+    "task_id": "task_01",
+    "title": "Module Project",
+    "description": "Build a mini project across several modules.",
+    "relative_path": "levels/level_15/tasks/task_01"
+  },
+  {
+    "level": 15,
+    "task_id": "task_02",
+    "title": "Advanced Console Flow",
+    "description": "Handle a more complete console application flow.",
+    "relative_path": "levels/level_15/tasks/task_02"
+  },
+  {
+    "level": 15,
+    "task_id": "task_03",
+    "title": "Data Processor",
+    "description": "Process structured data into useful summaries.",
+    "relative_path": "levels/level_15/tasks/task_03"
+  },
+  {
+    "level": 15,
+    "task_id": "task_04",
+    "title": "Result Store",
+    "description": "Persist and reload complex result data.",
+    "relative_path": "levels/level_15/tasks/task_04"
+  },
+  {
+    "level": 15,
+    "task_id": "task_05",
+    "title": "Architecture Cleanup",
+    "description": "Improve module boundaries in a larger script.",
+    "relative_path": "levels/level_15/tasks/task_05"
+  },
+  {
+    "level": 15,
+    "task_id": "task_06",
+    "title": "Debug Project",
+    "description": "Repair an incomplete multi-file project.",
+    "relative_path": "levels/level_15/tasks/task_06"
+  },
+  {
+    "level": 15,
+    "task_id": "task_07",
+    "title": "Terminal Dashboard",
+    "description": "Show a report dashboard in the terminal.",
+    "relative_path": "levels/level_15/tasks/task_07"
+  },
+  {
+    "level": 15,
+    "task_id": "task_08",
+    "title": "Hybrid Engine",
+    "description": "Combine quiz and task logic in one engine.",
+    "relative_path": "levels/level_15/tasks/task_08"
+  },
+  {
+    "level": 15,
+    "task_id": "task_09",
+    "title": "Progress Tracker",
+    "description": "Track student progress across sessions.",
+    "relative_path": "levels/level_15/tasks/task_09"
+  },
+  {
+    "level": 15,
+    "task_id": "task_10",
+    "title": "Capstone Starter",
+    "description": "Finish a capstone-style starter project.",
+    "relative_path": "levels/level_15/tasks/task_10"
+  }
+]

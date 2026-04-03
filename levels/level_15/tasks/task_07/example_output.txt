@@ -1,0 +1,2 @@
+Students: 3
+Average score: 88

@@ -1,0 +1,72 @@
+[
+  {
+    "level": 9,
+    "task_id": "task_01",
+    "title": "Save Score",
+    "description": "Write a score to a text file.",
+    "relative_path": "levels/level_09/tasks/task_01"
+  },
+  {
+    "level": 9,
+    "task_id": "task_02",
+    "title": "Load Names",
+    "description": "Read names from a file safely.",
+    "relative_path": "levels/level_09/tasks/task_02"
+  },
+  {
+    "level": 9,
+    "task_id": "task_03",
+    "title": "Append Log",
+    "description": "Append events to a log file.",
+    "relative_path": "levels/level_09/tasks/task_03"
+  },
+  {
+    "level": 9,
+    "task_id": "task_04",
+    "title": "Safe Integer",
+    "description": "Handle invalid integer input with try/except.",
+    "relative_path": "levels/level_09/tasks/task_04"
+  },
+  {
+    "level": 9,
+    "task_id": "task_05",
+    "title": "Missing File",
+    "description": "Recover from a missing file.",
+    "relative_path": "levels/level_09/tasks/task_05"
+  },
+  {
+    "level": 9,
+    "task_id": "task_06",
+    "title": "Config Loader",
+    "description": "Read a tiny config file into a dictionary.",
+    "relative_path": "levels/level_09/tasks/task_06"
+  },
+  {
+    "level": 9,
+    "task_id": "task_07",
+    "title": "Report Writer",
+    "description": "Write a simple text report.",
+    "relative_path": "levels/level_09/tasks/task_07"
+  },
+  {
+    "level": 9,
+    "task_id": "task_08",
+    "title": "Safe Menu",
+    "description": "Build a menu app that handles bad input.",
+    "relative_path": "levels/level_09/tasks/task_08"
+  },
+  {
+    "level": 9,
+    "task_id": "task_09",
+    "title": "Note Keeper",
+    "description": "Save and show small notes.",
+    "relative_path": "levels/level_09/tasks/task_09"
+  },
+  {
+    "level": 9,
+    "task_id": "task_10",
+    "title": "CSV Parser",
+    "description": "Parse comma-separated lines without csv module.",
+    "relative_path": "levels/level_09/tasks/task_10"
+  }
+]

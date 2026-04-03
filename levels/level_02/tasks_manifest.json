@@ -1,0 +1,72 @@
+[
+  {
+    "level": 2,
+    "task_id": "task_01",
+    "title": "Number Compare",
+    "description": "Compare two numbers and print the larger one.",
+    "relative_path": "levels/level_02/tasks/task_01"
+  },
+  {
+    "level": 2,
+    "task_id": "task_02",
+    "title": "Pass Check",
+    "description": "Report if a score is enough to pass.",
+    "relative_path": "levels/level_02/tasks/task_02"
+  },
+  {
+    "level": 2,
+    "task_id": "task_03",
+    "title": "Even Or Odd",
+    "description": "Decide if a number is even or odd.",
+    "relative_path": "levels/level_02/tasks/task_03"
+  },
+  {
+    "level": 2,
+    "task_id": "task_04",
+    "title": "Bigger Smaller",
+    "description": "Print a relation between two values.",
+    "relative_path": "levels/level_02/tasks/task_04"
+  },
+  {
+    "level": 2,
+    "task_id": "task_05",
+    "title": "Mini Calculator",
+    "description": "Choose an operation with if statements.",
+    "relative_path": "levels/level_02/tasks/task_05"
+  },
+  {
+    "level": 2,
+    "task_id": "task_06",
+    "title": "Yes No Gate",
+    "description": "Handle a yes or no answer safely.",
+    "relative_path": "levels/level_02/tasks/task_06"
+  },
+  {
+    "level": 2,
+    "task_id": "task_07",
+    "title": "Age Range",
+    "description": "Check if age is inside a valid range.",
+    "relative_path": "levels/level_02/tasks/task_07"
+  },
+  {
+    "level": 2,
+    "task_id": "task_08",
+    "title": "Score Threshold",
+    "description": "Print different feedback for score bands.",
+    "relative_path": "levels/level_02/tasks/task_08"
+  },
+  {
+    "level": 2,
+    "task_id": "task_09",
+    "title": "Password Match",
+    "description": "Compare two text values for equality.",
+    "relative_path": "levels/level_02/tasks/task_09"
+  },
+  {
+    "level": 2,
+    "task_id": "task_10",
+    "title": "Traffic Light",
+    "description": "React to red, yellow, or green.",
+    "relative_path": "levels/level_02/tasks/task_10"
+  }
+]

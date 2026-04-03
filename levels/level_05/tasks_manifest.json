@@ -1,0 +1,72 @@
+[
+  {
+    "level": 5,
+    "task_id": "task_01",
+    "title": "Vowel Counter",
+    "description": "Count vowels in a short text.",
+    "relative_path": "levels/level_05/tasks/task_01"
+  },
+  {
+    "level": 5,
+    "task_id": "task_02",
+    "title": "Reverse Text",
+    "description": "Reverse a word or sentence.",
+    "relative_path": "levels/level_05/tasks/task_02"
+  },
+  {
+    "level": 5,
+    "task_id": "task_03",
+    "title": "Palindrome Check",
+    "description": "Check if cleaned text reads the same backward.",
+    "relative_path": "levels/level_05/tasks/task_03"
+  },
+  {
+    "level": 5,
+    "task_id": "task_04",
+    "title": "Space Cleaner",
+    "description": "Reduce extra spaces in input text.",
+    "relative_path": "levels/level_05/tasks/task_04"
+  },
+  {
+    "level": 5,
+    "task_id": "task_05",
+    "title": "Word Length",
+    "description": "Show the length of each word.",
+    "relative_path": "levels/level_05/tasks/task_05"
+  },
+  {
+    "level": 5,
+    "task_id": "task_06",
+    "title": "Letter Replacer",
+    "description": "Replace selected letters in text.",
+    "relative_path": "levels/level_05/tasks/task_06"
+  },
+  {
+    "level": 5,
+    "task_id": "task_07",
+    "title": "Edge Characters",
+    "description": "Print the first and last character.",
+    "relative_path": "levels/level_05/tasks/task_07"
+  },
+  {
+    "level": 5,
+    "task_id": "task_08",
+    "title": "Sentence Split",
+    "description": "Split a sentence into words.",
+    "relative_path": "levels/level_05/tasks/task_08"
+  },
+  {
+    "level": 5,
+    "task_id": "task_09",
+    "title": "Title Formatter",
+    "description": "Convert text to title style.",
+    "relative_path": "levels/level_05/tasks/task_09"
+  },
+  {
+    "level": 5,
+    "task_id": "task_10",
+    "title": "Secret Mask",
+    "description": "Hide letters except a few visible ones.",
+    "relative_path": "levels/level_05/tasks/task_10"
+  }
+]

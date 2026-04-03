@@ -1,0 +1,72 @@
+[
+  {
+    "level": 4,
+    "task_id": "task_01",
+    "title": "Count To N",
+    "description": "Use a loop to print numbers to N.",
+    "relative_path": "levels/level_04/tasks/task_01"
+  },
+  {
+    "level": 4,
+    "task_id": "task_02",
+    "title": "Running Sum",
+    "description": "Add numbers inside a loop.",
+    "relative_path": "levels/level_04/tasks/task_02"
+  },
+  {
+    "level": 4,
+    "task_id": "task_03",
+    "title": "Table Slice",
+    "description": "Print part of a multiplication table.",
+    "relative_path": "levels/level_04/tasks/task_03"
+  },
+  {
+    "level": 4,
+    "task_id": "task_04",
+    "title": "Guess Loop",
+    "description": "Keep asking until the answer is correct.",
+    "relative_path": "levels/level_04/tasks/task_04"
+  },
+  {
+    "level": 4,
+    "task_id": "task_05",
+    "title": "Menu Until Exit",
+    "description": "Repeat a menu until the user chooses exit.",
+    "relative_path": "levels/level_04/tasks/task_05"
+  },
+  {
+    "level": 4,
+    "task_id": "task_06",
+    "title": "Star Pattern",
+    "description": "Draw a simple triangle of stars.",
+    "relative_path": "levels/level_04/tasks/task_06"
+  },
+  {
+    "level": 4,
+    "task_id": "task_07",
+    "title": "Largest Finder",
+    "description": "Track the largest number from several inputs.",
+    "relative_path": "levels/level_04/tasks/task_07"
+  },
+  {
+    "level": 4,
+    "task_id": "task_08",
+    "title": "Countdown",
+    "description": "Print a text countdown.",
+    "relative_path": "levels/level_04/tasks/task_08"
+  },
+  {
+    "level": 4,
+    "task_id": "task_09",
+    "title": "Point Collector",
+    "description": "Accumulate points over several rounds.",
+    "relative_path": "levels/level_04/tasks/task_09"
+  },
+  {
+    "level": 4,
+    "task_id": "task_10",
+    "title": "Loop Game",
+    "description": "Build a tiny loop-based mini game.",
+    "relative_path": "levels/level_04/tasks/task_10"
+  }
+]

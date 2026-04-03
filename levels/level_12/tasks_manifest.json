@@ -1,0 +1,72 @@
+[
+  {
+    "level": 12,
+    "task_id": "task_01",
+    "title": "Comprehension Refactor",
+    "description": "Turn loops into readable comprehensions.",
+    "relative_path": "levels/level_12/tasks/task_01"
+  },
+  {
+    "level": 12,
+    "task_id": "task_02",
+    "title": "Sequence Generator",
+    "description": "Yield a custom numeric sequence.",
+    "relative_path": "levels/level_12/tasks/task_02"
+  },
+  {
+    "level": 12,
+    "task_id": "task_03",
+    "title": "Timing Decorator",
+    "description": "Wrap a function with a simple timing decorator.",
+    "relative_path": "levels/level_12/tasks/task_03"
+  },
+  {
+    "level": 12,
+    "task_id": "task_04",
+    "title": "Collection Pipeline",
+    "description": "Transform data through several clean steps.",
+    "relative_path": "levels/level_12/tasks/task_04"
+  },
+  {
+    "level": 12,
+    "task_id": "task_05",
+    "title": "Functional Cleanup",
+    "description": "Refactor repetitive code into compact helpers.",
+    "relative_path": "levels/level_12/tasks/task_05"
+  },
+  {
+    "level": 12,
+    "task_id": "task_06",
+    "title": "Helper Toolkit",
+    "description": "Create advanced reusable helper utilities.",
+    "relative_path": "levels/level_12/tasks/task_06"
+  },
+  {
+    "level": 12,
+    "task_id": "task_07",
+    "title": "Data Transformer",
+    "description": "Transform raw records into a cleaner structure.",
+    "relative_path": "levels/level_12/tasks/task_07"
+  },
+  {
+    "level": 12,
+    "task_id": "task_08",
+    "title": "Iterator Logic",
+    "description": "Build a reusable custom iterator.",
+    "relative_path": "levels/level_12/tasks/task_08"
+  },
+  {
+    "level": 12,
+    "task_id": "task_09",
+    "title": "Report Builder",
+    "description": "Generate a compact report from multiple inputs.",
+    "relative_path": "levels/level_12/tasks/task_09"
+  },
+  {
+    "level": 12,
+    "task_id": "task_10",
+    "title": "Readable Refactor",
+    "description": "Improve a messy script while keeping behavior.",
+    "relative_path": "levels/level_12/tasks/task_10"
+  }
+]

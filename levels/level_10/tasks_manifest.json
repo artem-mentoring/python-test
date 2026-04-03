@@ -1,0 +1,72 @@
+[
+  {
+    "level": 10,
+    "task_id": "task_01",
+    "title": "Mini Quiz Game",
+    "description": "Combine functions and loops in a quiz game.",
+    "relative_path": "levels/level_10/tasks/task_01"
+  },
+  {
+    "level": 10,
+    "task_id": "task_02",
+    "title": "Progress Saver",
+    "description": "Save and load game progress.",
+    "relative_path": "levels/level_10/tasks/task_02"
+  },
+  {
+    "level": 10,
+    "task_id": "task_03",
+    "title": "Modular Score App",
+    "description": "Split a score tracker into modules.",
+    "relative_path": "levels/level_10/tasks/task_03"
+  },
+  {
+    "level": 10,
+    "task_id": "task_04",
+    "title": "Utility Module",
+    "description": "Create reusable helpers for a console app.",
+    "relative_path": "levels/level_10/tasks/task_04"
+  },
+  {
+    "level": 10,
+    "task_id": "task_05",
+    "title": "Tracker Menu",
+    "description": "Build a menu-based tracker with storage.",
+    "relative_path": "levels/level_10/tasks/task_05"
+  },
+  {
+    "level": 10,
+    "task_id": "task_06",
+    "title": "Text Report",
+    "description": "Generate a report from collected data.",
+    "relative_path": "levels/level_10/tasks/task_06"
+  },
+  {
+    "level": 10,
+    "task_id": "task_07",
+    "title": "Step Calculator",
+    "description": "Build a calculator that runs multiple steps.",
+    "relative_path": "levels/level_10/tasks/task_07"
+  },
+  {
+    "level": 10,
+    "task_id": "task_08",
+    "title": "Planner App",
+    "description": "Create a tiny console planner.",
+    "relative_path": "levels/level_10/tasks/task_08"
+  },
+  {
+    "level": 10,
+    "task_id": "task_09",
+    "title": "Topic Mixer",
+    "description": "Combine strings, lists, and files in one task.",
+    "relative_path": "levels/level_10/tasks/task_09"
+  },
+  {
+    "level": 10,
+    "task_id": "task_10",
+    "title": "Project Polisher",
+    "description": "Refactor a small multi-step console program.",
+    "relative_path": "levels/level_10/tasks/task_10"
+  }
+]

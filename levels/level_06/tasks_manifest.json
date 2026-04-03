@@ -1,0 +1,72 @@
+[
+  {
+    "level": 6,
+    "task_id": "task_01",
+    "title": "List Average",
+    "description": "Calculate the average of numbers in a list.",
+    "relative_path": "levels/level_06/tasks/task_01"
+  },
+  {
+    "level": 6,
+    "task_id": "task_02",
+    "title": "Max Min Report",
+    "description": "Find the smallest and largest numbers.",
+    "relative_path": "levels/level_06/tasks/task_02"
+  },
+  {
+    "level": 6,
+    "task_id": "task_03",
+    "title": "Simple Deduper",
+    "description": "Build a list without duplicates.",
+    "relative_path": "levels/level_06/tasks/task_03"
+  },
+  {
+    "level": 6,
+    "task_id": "task_04",
+    "title": "Shopping List",
+    "description": "Collect and display shopping items.",
+    "relative_path": "levels/level_06/tasks/task_04"
+  },
+  {
+    "level": 6,
+    "task_id": "task_05",
+    "title": "Positives Negatives",
+    "description": "Count positive and negative values.",
+    "relative_path": "levels/level_06/tasks/task_05"
+  },
+  {
+    "level": 6,
+    "task_id": "task_06",
+    "title": "List Merge",
+    "description": "Combine two lists into one result.",
+    "relative_path": "levels/level_06/tasks/task_06"
+  },
+  {
+    "level": 6,
+    "task_id": "task_07",
+    "title": "Find Index",
+    "description": "Search for an item and report its index.",
+    "relative_path": "levels/level_06/tasks/task_07"
+  },
+  {
+    "level": 6,
+    "task_id": "task_08",
+    "title": "Manual Filter",
+    "description": "Keep only values that pass a rule.",
+    "relative_path": "levels/level_06/tasks/task_08"
+  },
+  {
+    "level": 6,
+    "task_id": "task_09",
+    "title": "Sorted View",
+    "description": "Show the same data in sorted order.",
+    "relative_path": "levels/level_06/tasks/task_09"
+  },
+  {
+    "level": 6,
+    "task_id": "task_10",
+    "title": "Movie Collector",
+    "description": "Store and display favourite movies.",
+    "relative_path": "levels/level_06/tasks/task_10"
+  }
+]

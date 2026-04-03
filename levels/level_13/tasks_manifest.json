@@ -1,0 +1,72 @@
+[
+  {
+    "level": 13,
+    "task_id": "task_01",
+    "title": "Student Class",
+    "description": "Create a Student class with useful methods.",
+    "relative_path": "levels/level_13/tasks/task_01"
+  },
+  {
+    "level": 13,
+    "task_id": "task_02",
+    "title": "Pet Class",
+    "description": "Model a pet with state changes.",
+    "relative_path": "levels/level_13/tasks/task_02"
+  },
+  {
+    "level": 13,
+    "task_id": "task_03",
+    "title": "Bank Account Lite",
+    "description": "Track balance with a small account class.",
+    "relative_path": "levels/level_13/tasks/task_03"
+  },
+  {
+    "level": 13,
+    "task_id": "task_04",
+    "title": "Quiz Question Class",
+    "description": "Represent a quiz question as an object.",
+    "relative_path": "levels/level_13/tasks/task_04"
+  },
+  {
+    "level": 13,
+    "task_id": "task_05",
+    "title": "State Class",
+    "description": "Store and update simple internal state.",
+    "relative_path": "levels/level_13/tasks/task_05"
+  },
+  {
+    "level": 13,
+    "task_id": "task_06",
+    "title": "Object Practice",
+    "description": "Instantiate several objects and interact with them.",
+    "relative_path": "levels/level_13/tasks/task_06"
+  },
+  {
+    "level": 13,
+    "task_id": "task_07",
+    "title": "Scoreboard Class",
+    "description": "Wrap scoreboard behavior in a class.",
+    "relative_path": "levels/level_13/tasks/task_07"
+  },
+  {
+    "level": 13,
+    "task_id": "task_08",
+    "title": "Inventory Item",
+    "description": "Create an item class for inventory data.",
+    "relative_path": "levels/level_13/tasks/task_08"
+  },
+  {
+    "level": 13,
+    "task_id": "task_09",
+    "title": "Todo Item",
+    "description": "Represent a to-do item with methods.",
+    "relative_path": "levels/level_13/tasks/task_09"
+  },
+  {
+    "level": 13,
+    "task_id": "task_10",
+    "title": "OOP Refactor",
+    "description": "Refactor procedural code into a class.",
+    "relative_path": "levels/level_13/tasks/task_10"
+  }
+]

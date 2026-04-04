@@ -11,6 +11,8 @@
   "result.title": "Your Result",
   "result.next_steps": "Recommended Next Steps",
   "result.tasks_title": "Practice Tasks For Your Level",
+  "result.report_saved": "Assessment report saved to: {path}",
+  "result.report_csv_saved": "Assessment CSV summary saved to: {path}",
   "result.task_column.title": "Task",
   "result.task_column.description": "Description",
   "result.level_folder": "Open the tasks in levels/level_{level:02d}/tasks",

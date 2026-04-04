@@ -11,6 +11,7 @@ ENCRYPTED_QUESTION_DIR = DATA_DIR / "encrypted"
 I18N_DIR = ROOT_DIR / "i18n"
 LEVELS_DIR = ROOT_DIR / "levels"
 TEACHER_DIR = ROOT_DIR / ".teacher"
+RESULTS_DIR = DATA_DIR / "results"
 
 
 @dataclass(frozen=True)

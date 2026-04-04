@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 from enum import StrEnum
+from pathlib import Path
 
 
 class QuestionType(StrEnum):
@@ -48,6 +49,8 @@ class AssessmentResult:
     correct_answers: int
     mistakes: int
     recommended_tasks: list[TaskSummary]
+    report_path: Path | None = None
+    report_csv_path: Path | None = None
 
 
 @dataclass(frozen=True)

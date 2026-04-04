@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import os
+from dataclasses import replace
 from time import sleep
 
 from rich.align import Align
@@ -14,6 +15,7 @@ from app.config import DEFAULT_CONFIG
 from app.engine import AdaptiveAssessmentEngine
 from app.localization import Localization
 from app.question_loader import load_questions
+from app.reporting import save_assessment_report
 from app.session import AssessmentSession
 from app.task_repository import load_tasks_for_level
 
@@ -42,8 +44,11 @@ class AssessmentApp:
             correct = engine.register_answer(session, question, answer)
             self.show_feedback(correct, i18n)
 
+        session.mark_completed()
         estimated_level = engine.estimate_level(session)
         result = engine.build_result(session, i18n, load_tasks_for_level(estimated_level))
+        report_path, csv_path = save_assessment_report(session, result)
+        result = replace(result, report_path=report_path, report_csv_path=csv_path)
         self.render_result(result, i18n)
 
     def clear_screen(self) -> None:
@@ -131,3 +136,7 @@ class AssessmentApp:
             task_table.add_row(str(index), task.title, task.description)
         self.console.print(task_table)
         self.console.print(Panel(i18n.t("result.level_folder", level=result.estimated_level), border_style="yellow"))
+        if result.report_path is not None:
+            self.console.print(Panel(i18n.t("result.report_saved", path=str(result.report_path)), border_style="cyan"))
+        if result.report_csv_path is not None:
+            self.console.print(Panel(i18n.t("result.report_csv_saved", path=str(result.report_csv_path)), border_style="blue"))

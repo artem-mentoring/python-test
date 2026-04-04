@@ -11,6 +11,8 @@
   "result.title": "Твой результат",
   "result.next_steps": "Что делать дальше",
   "result.tasks_title": "Практические задания для твоего уровня",
+  "result.report_saved": "Отчёт по оценке сохранён в: {path}",
+  "result.report_csv_saved": "CSV-сводка по оценке сохранена в: {path}",
   "result.task_column.title": "Задание",
   "result.task_column.description": "Описание",
   "result.level_folder": "Открой задания в levels/level_{level:02d}/tasks",

@@ -121,4 +121,5 @@ class AdaptiveAssessmentEngine:
             correct_answers=session.total_correct,
             mistakes=session.total_incorrect,
             recommended_tasks=recommended_tasks,
+            report_path=None,
         )

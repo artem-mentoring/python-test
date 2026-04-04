@@ -10,6 +10,7 @@ This repository contains a terminal-based educational platform that assesses a s
 - estimated level result with interpretation and next-step guidance;
 - 15 curriculum levels with 10 student tasks each;
 - encrypted question banks for `en` and `ru`;
+- saved JSON and CSV assessment reports for later review;
 - teacher-only notes and solution placeholders kept outside the student task folders;
 - basic tests for crypto, localization, question loading, adaptive behavior, and curriculum structure.
 
@@ -33,6 +34,21 @@ python3 main.py
 ```
 
 The app starts with language selection, asks for the student's name, runs the assessment, and finishes with a result summary plus the recommended task pack.
+
+Each completed run also saves:
+
+- a detailed JSON report in `data/results/`
+- a CSV companion file in `data/results/`
+
+The saved report includes timestamps, student name, summary metrics, per-level performance, and every answer given during the run. The JSON report is also signed by the app so a future reader tool can check whether the file still matches what the app originally generated.
+
+## Read Saved Reports
+
+```bash
+python3 read_reports.py
+```
+
+This shows a compact summary of the most recent saved assessment reports.
 
 ## Content Workflow
 
